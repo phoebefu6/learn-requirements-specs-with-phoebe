@@ -80,7 +80,7 @@ paragraph, or drop a component to fit.
   numbers will differ" only where a learner computes something themselves.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws".
+- Describe chance in plain words.
 - No Chinese terms are needed on these pages.
 - NO cross marks anywhere: never ✗ ✘ ✕ ❌ ×. Label states in words ("Before", "Vague", "Passes").
   The only glyphs allowed in pills are ✓ and ◐ in the covered rows.
